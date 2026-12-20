@@ -147,18 +147,17 @@ def render(deals: list[dict], today: dt.date) -> str:
     if featured:
         out.append("## ⭐ Featured deals\n")
         out.append("> Hand-picked by the maintainer: the best value right now.\n")
-        out.append("| Vendor | Deal | Code | Ends | Status |")
-        out.append("|---|---|---|---|---|")
+        out.append("| Vendor | Deal |")
+        out.append("|---|---|")
         for (key, label), d in featured:
             certs = f"<br><sub>{', '.join(d['certs'])}</sub>" if d.get("certs") else ""
             note = f"<br><sub>⭐ {cell(d['featured_note'])}</sub>" if d.get("featured_note") else ""
-            code = f"`{cell(d['code'])}`" if d.get("code") else "_auto_"
-            if d.get("pinned"):
-                label = f"📌 Pinned · ended {as_date(d['ends']):%b %d}" if key == "5" else f"📌 {label}"
-            out.append(
-                f"| {logo_html(d)}**[{cell(d['vendor'])}]({d['url']})**{certs} | {cell(d['discount'])}{note} "
-                f"| {code} | {fmt_date(d.get('ends'))} | {label} |"
-            )
+            # featured_text replaces the Deal cell in this block; one line per text line.
+            if d.get("featured_text"):
+                deal = "<br>".join(cell(line) for line in str(d["featured_text"]).strip().splitlines())
+            else:
+                deal = f"{cell(d['discount'])}{note}"
+            out.append(f"| {logo_html(d)}**[{cell(d['vendor'])}]({d['url']})**{certs} | {deal} |")
         out.append("")
 
     ending = sorted(
@@ -225,7 +224,7 @@ def export(deals: list[dict], today: dt.date) -> None:
         clean.append(row)
     (ROOT / "data" / "deals.json").write_text(json.dumps(clean, indent=2, ensure_ascii=False) + "\n")
     fields = ["status", "vendor", "category", "offer", "certs", "discount", "code",
-              "starts", "ends", "url", "source", "source_url", "featured", "featured_note", "pinned", "logo", "logo_dark", "last_year", "notes", "last_checked"]
+              "starts", "ends", "url", "source", "source_url", "featured", "featured_note", "featured_text", "pinned", "logo", "logo_dark", "last_year", "notes", "last_checked"]
     with open(ROOT / "data" / "deals.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
