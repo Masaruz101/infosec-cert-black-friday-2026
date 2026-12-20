@@ -26,9 +26,9 @@
 
 > Hand-picked by the maintainer: the best value right now.
 
-| Vendor | Deal | Code | Ends | Status |
-|---|---|---|---|---|
-| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)**<br><sub>GSCP, GSCE</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99<br><sub>⭐ Yearly members get a further 25% off certs (GSCP $149.25, GSCE $299.25); students get 40% off.</sub> | _auto_ | Dec 31, 2026 | 📌 ✅ Live |
+| Vendor | Deal |
+|---|---|
+| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)**<br><sub>GSCP, GSCE</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99<br><sub>⭐ Yearly members get a further 25% off certs (GSCP $149.25, GSCE $299.25); students get 40% off.</sub> |
 
 ### ⏰ Ending next
 
