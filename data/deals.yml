@@ -405,6 +405,9 @@ deals:
     featured: true
     pinned: true
     featured_note: "Yearly members get a further 25% off certs (GSCP $149.25, GSCE $299.25); students get 40% off."
+    featured_text: |
+      Hands-on AI security training: 200+ labs on LLM, MCP and agentic AI security
+      🔥 40% OFF yearly + 4-Month Pass · no code needed
     logo: assets/logos/genai-security-lab.png
     logo_dark: assets/logos/genai-security-lab-dark.png
     notes: "No code needed. Launch prices end Dec 31; plan prices are standing."
